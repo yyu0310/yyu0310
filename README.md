@@ -25,6 +25,14 @@ I trade stocks and prediction markets. The repos here are tools I built to autom
   <a href="https://github.com/yyu0310/stg-premium-chart"><img src="profile/pin-stg-premium-chart.svg" alt="stg-premium-chart" width="49%"></a>
 </p>
 
+## Study tools
+
+<p>
+  <a href="https://github.com/yyu0310/nccu-course-mcp"><img src="profile/pin-nccu-course-mcp.svg" alt="nccu-course-mcp" width="49%"></a>
+  <a href="https://github.com/yyu0310/nccu-library-mcp"><img src="profile/pin-nccu-library-mcp.svg" alt="nccu-library-mcp" width="49%"></a>
+  <a href="https://github.com/yyu0310/moodle-student-kit"><img src="profile/pin-moodle-student-kit.svg" alt="moodle-student-kit" width="49%"></a>
+</p>
+
 ## Privacy and personal data
 
 <p>
