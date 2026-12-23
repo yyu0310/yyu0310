@@ -14,7 +14,6 @@ I trade stocks and prediction markets. The repos here are tools I built to autom
 <p>
   <a href="https://github.com/yyu0310/cc-to-antigravity-cli-bridge"><img src="profile/pin-cc-to-antigravity-cli-bridge.svg" alt="cc-to-antigravity-cli-bridge" width="49%"></a>
   <a href="https://github.com/yyu0310/cc-to-grok-bridge"><img src="profile/pin-cc-to-grok-bridge.svg" alt="cc-to-grok-bridge" width="49%"></a>
-  <a href="https://github.com/yyu0310/claude-code-security-starter"><img src="profile/pin-claude-code-security-starter.svg" alt="claude-code-security-starter" width="49%"></a>
   <a href="https://github.com/yyu0310/geek-on-autopilot"><img src="profile/pin-geek-on-autopilot.svg" alt="geek-on-autopilot" width="49%"></a>
 </p>
 

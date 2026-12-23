@@ -53,14 +53,6 @@ jobs:
       - uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=${{ github.repository_owner }}&repo=claude-code-security-starter&theme=transparent
-          path: profile/pin-claude-code-security-starter.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
-
-      - uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
           options: username=${{ github.repository_owner }}&repo=geek-on-autopilot&theme=transparent
           path: profile/pin-geek-on-autopilot.svg
           token: ${{ secrets.GITHUB_TOKEN }}
